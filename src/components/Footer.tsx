@@ -7,10 +7,6 @@ export function Footer() {
         <div className="md:col-span-2">
           <p className="font-display text-3xl">{person.name}</p>
           <p className="mt-3 text-sm text-cream/90">{person.title}</p>
-          <p className="mt-1 text-sm text-cream/75">
-            {person.institution}, {person.country}
-          </p>
-          <p className="mt-3 text-sm text-teal-bright">{person.doctoralLine}</p>
         </div>
         <div>
           <p className="text-xs uppercase tracking-[0.22em] text-teal-bright">
